@@ -1,6 +1,6 @@
 from src.models import get_llm
-from langchain.tools import Tool
-from langchain.prompts import PromptTemplate
+from langchain_core.tools import Tool
+from langchain_core.prompts import PromptTemplate
 from src.chains import conversation_chain, conversation_stage_chain, conversation_tool_chain, conversation_chain_with_tools
 from src.text_to_speech import text_to_speech
 from src.variables import *

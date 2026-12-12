@@ -1,5 +1,6 @@
 audio
 .venv
+venv
 .env
 .idea
 __pycache__

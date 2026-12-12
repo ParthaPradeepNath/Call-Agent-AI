@@ -3,7 +3,7 @@ import pinecone
 from pinecone import Pinecone
 from pinecone import ServerlessSpec
 from langchain_huggingface import HuggingFaceEmbeddings
-from langchain.text_splitter import CharacterTextSplitter
+from langchain_text_splitters import CharacterTextSplitter
 from langchain_pinecone import PineconeVectorStore
 from dotenv import load_dotenv
 load_dotenv()
